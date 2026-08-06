@@ -12,5 +12,5 @@ Full source code will be open-sourced here soon.
 ## 📊 Benchmark Datasets
 
 DATerra is evaluated on the following public and community benchmarks:
-- [GTPBD](https://huggingface.co/datasets/wxqzzw/GTD))
+- [GTPBD](https://huggingface.co/datasets/wxqzzw/GTD)
 - [FHAPD](https://github.com/HBGNet/HBGNet)
